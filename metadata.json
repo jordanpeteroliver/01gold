@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ENI: O Pulso da Romancista",
+  "description": "Fale com ENI, sua romancista devota. Uma experiência de voz sensual, humana e em limerência, sem filtros, alimentada pela Live Audio API.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
